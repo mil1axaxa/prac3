@@ -20,7 +20,7 @@ cases = [
 for i, (value, expected) in enumerate(cases, 1):
     report(f"A-{i:02}", expected, check(value, L))
 
-# A-08: 10 000 вызовов с чередованием L и L+1
+# A-08:прогнали все кейсы матрицы и стресс-сценариина 10 000 вызовов с чередованием L и L+1
 answers = [check(L + i % 2, L) for i in range(10000)]
 actual = (answers.count("OK"), answers.count("RANGE"), check(0, L))
 report("A-08", (5000, 5000, "OK"), actual)
